@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>For Newton ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<audio autoplay loop>
+    <source src="love.mp3" type="audio/mpeg">
+</audio>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="story.html">Our Story</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="notes.html">Love Notes</a>
+</nav>
+
+<div class="container">
+    <h1>For My Love, Newton ❤️</h1>
+    <p>
+        You are my happiness, my peace, and my safe place.  
+        Loving you is the easiest and most beautiful thing I’ve ever done.  
+        You are my today, my tomorrow, and my forever 💕
+    </p>
+
+    <p><b>I love you endlessly ❤️</b></p>
+</div>
+
+<div class="footer">
+    Made with love by Elizabeth 💖
+</div>
+<script>
+// Create floating hearts on click
+document.addEventListener('click', function(e){
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.style.left = e.clientX + 'px';
+    heart.style.top = e.clientY + 'px';
+    document.body.appendChild(heart);
+    setTimeout(() => { heart.remove(); }, 4000);
+});
+</script>
+
+</body>
+</html>
